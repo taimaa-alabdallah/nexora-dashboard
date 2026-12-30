@@ -1,0 +1,55 @@
+
+import type { TeamMember } from "../types/team";
+
+export const teamMembers: TeamMember[] = [
+    {
+        id: "user-1",
+        name: "Sarah Johnson",
+        email: "sarah@example.com",
+        initials: "SJ",
+        avatarColor: "bg-purple-100 text-purple-700",
+        role: "owner",
+        status: "active",
+        joinedAt: "2025-01-15",
+    },
+    {
+        id: "user-2",
+        name: "Michael Chen",
+        email: "michael@example.com",
+        initials: "MC",
+        avatarColor: "bg-blue-100 text-blue-700",
+        role: "admin",
+        status: "active",
+        joinedAt: "2025-02-10",
+    },
+    {
+        id: "user-3",
+        name: "Emily Davis",
+        email: "emily@example.com",
+        initials: "ED",
+        avatarColor: "bg-pink-100 text-pink-700",
+        role: "member",
+        status: "active",
+        joinedAt: "2025-03-05",
+    },
+    {
+        id: "user-4",
+        name: "James Wilson",
+        email: "james@example.com",
+        initials: "JW",
+        avatarColor: "bg-orange-100 text-orange-700",
+        role: "member",
+        status: "active",
+        joinedAt: "2025-04-12",
+    },
+    {
+        id: "user-5",
+        name: "David Brown",
+        email: "david@example.com",
+        initials: "DB",
+        avatarColor: "bg-green-100 text-green-700",
+        role: "member",
+        status: "active",
+        joinedAt: "2025-05-20",
+    },
+];
